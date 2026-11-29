@@ -1,4 +1,4 @@
-# [Roofminer (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2240071250)
+# [[Abandoned] Roofminer (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2240071250)
 
 ![Image](https://img.litet.net/logos/Info.png)
 
@@ -7,7 +7,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1577543375
 
 - Added a tooltip with the current roof-type
 
-![Image](https://img.litet.net/logos/Notice.png)
+![Image](https://img.litet.net/logos/Removed.png)
 	
 ![Image](https://img.litet.net/logos/OriginalDescription.png)
 
